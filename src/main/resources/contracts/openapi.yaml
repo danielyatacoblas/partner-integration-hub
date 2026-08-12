@@ -1,0 +1,32 @@
+openapi: 3.1.0
+info: { title: Partner Integration Hub, version: 1.0.0 }
+paths:
+  /api/v1/integrations:
+    post:
+      operationId: submitIntegration
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/IntegrationCommand' }
+      responses:
+        '202': { description: Queued or previously accepted }
+  /api/v1/integrations/{id}:
+    get:
+      operationId: getIntegration
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      responses:
+        '200': { description: Current tracking state }
+components:
+  schemas:
+    IntegrationCommand:
+      type: object
+      required: [externalId, provider, sku, quantity, contactEmail]
+      properties:
+        externalId: { type: string, maxLength: 80 }
+        provider: { type: string, enum: [SOAP_LEGACY, REST_MODERN] }
+        sku: { type: string }
+        quantity: { type: integer, minimum: 1 }
+        contactEmail: { type: string, format: email }
+        forceFailure: { type: boolean, default: false }

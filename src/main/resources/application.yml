@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: partner-integration-hub
+  datasource:
+    url: ${POSTGRES_URL:jdbc:postgresql://localhost:5446/integration}
+    username: ${POSTGRES_USER:integration}
+    password: ${POSTGRES_PASSWORD:integration}
+  artemis:
+    mode: native
+    broker-url: ${ARTEMIS_URL:tcp://localhost:61616}
+    user: ${ARTEMIS_USER:integration}
+    password: ${ARTEMIS_PASSWORD:integration}
+  jackson:
+    time-zone: UTC
+server:
+  port: ${PORT:8096}
+  shutdown: graceful
+cxf:
+  path: /services
+camel:
+  main:
+    name: partner-integration-context
+  health:
+    enabled: true
+partners:
+  soap:
+    url: ${SOAP_PARTNER_URL:http://localhost:8096/services/legacy-partner}
+    username: ${SOAP_USER:demo-client}
+    password: ${SOAP_PASSWORD:demo-secret}
+  rest:
+    url: ${REST_PARTNER_URL:http://localhost:8096/simulators/rest}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
