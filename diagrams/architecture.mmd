@@ -1,0 +1,9 @@
+flowchart LR
+    U[React Integration Console] --> API[Spring Boot API]
+    API --> C[Apache Camel Routes]
+    C --> SOAP[SOAP Partners]
+    C --> REST[REST Partners]
+    C --> Q[Retry and Dead Letter]
+    C --> DB[(PostgreSQL Audit)]
+    Q --> K[(Kafka)]
+    API --> O[OpenAPI and Metrics]

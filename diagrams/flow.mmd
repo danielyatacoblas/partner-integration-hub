@@ -1,0 +1,9 @@
+flowchart LR
+    A[Receive request] --> B[Validate contract]
+    B --> C[Transform canonical payload]
+    C --> D[Select partner adapter]
+    D --> E[Invoke SOAP or REST]
+    E --> F{Response}
+    F -->|success| G[Persist audit]
+    F -->|retryable| H[Retry with backoff]
+    F -->|terminal| I[Dead letter]
