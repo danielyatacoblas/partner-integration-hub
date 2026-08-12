@@ -1,5 +1,32 @@
 # Partner Integration Hub
 
+## Objetivo del proyecto
+
+Demostrar integración empresarial desacoplada entre sistemas REST y SOAP
+mediante Java 17, Spring Boot, Apache Camel, Artemis y un modelo canónico. La
+consola React hace visibles el routing, los reintentos, el tracking y la DLQ.
+
+## Evidencia visual
+
+![Consola de integraciones PartnerHub](docs/screenshots/dashboard-desktop.png)
+
+| Arquitectura | Flujo funcional | GitFlow |
+|---|---|---|
+| ![Arquitectura](diagrams/rendered/architecture.svg) | ![Flujo](diagrams/rendered/flow.svg) | ![GitFlow](diagrams/rendered/gitflow.svg) |
+
+Disponible también la [vista móvil](docs/screenshots/dashboard-mobile.png).
+
+## Consola web
+
+```bash
+cd frontend
+npm ci
+npm run dev
+```
+
+La UI abre en `http://localhost:5178` y enruta la API hacia
+`http://localhost:8096`.
+
 Hub empresarial con Java 17, Spring Boot, Apache Camel, ActiveMQ Artemis, PostgreSQL y Apache CXF. Normaliza solicitudes internas y las entrega a proveedores SOAP o REST sin acoplar el dominio a sus contratos.
 
 ## Lo que demuestra
