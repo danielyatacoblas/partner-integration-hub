@@ -14,7 +14,7 @@ Apache Camel, reintentos controlados y Dead Letter Queue observable.</i></p>
   <img src="https://img.shields.io/badge/Apache_Camel-4.14-E97826?logo=apache&logoColor=white" alt="Apache Camel">
   <img src="https://img.shields.io/badge/SOAP_+_REST-integración-65D5EF" alt="SOAP y REST">
   <img src="https://img.shields.io/badge/Artemis-DLQ-D22128?logo=apache&logoColor=white" alt="Artemis">
-  <img src="https://img.shields.io/badge/pruebas-3_aprobadas-2EAD33" alt="3 pruebas">
+  <img src="https://img.shields.io/badge/pruebas-4_aprobadas-2EAD33" alt="4 pruebas">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-blue" alt="MIT"></a>
 </p>
 
@@ -66,9 +66,15 @@ iniciada.
 
 ## Capturas
 
-| Escritorio | Móvil |
-|---|---|
-| <img src="docs/screenshots/dashboard-desktop.png" alt="PartnerHub escritorio" width="620"> | <img src="docs/screenshots/dashboard-mobile.png" alt="PartnerHub móvil" width="230"> |
+| Pantalla | Claro | Oscuro |
+|---|---|---|
+| Integration center | ![Integration center claro](docs/screenshots/01-integration-center-light.png) | ![Integration center oscuro](docs/screenshots/01-integration-center-dark.png) |
+| Solicitudes | ![Solicitudes claras](docs/screenshots/02-solicitudes-light.png) | ![Solicitudes oscuras](docs/screenshots/02-solicitudes-dark.png) |
+| Proveedores | ![Proveedores claro](docs/screenshots/03-proveedores-light.png) | ![Proveedores oscuro](docs/screenshots/03-proveedores-dark.png) |
+| Dead letter queue | ![DLQ clara](docs/screenshots/04-dead-letter-queue-light.png) | ![DLQ oscura](docs/screenshots/04-dead-letter-queue-dark.png) |
+| Reprocesos | ![Reprocesos claros](docs/screenshots/05-reprocesos-light.png) | ![Reprocesos oscuros](docs/screenshots/05-reprocesos-dark.png) |
+
+<p align="center"><img src="docs/screenshots/dashboard-mobile.png" alt="PartnerHub móvil" width="230"></p>
 
 ---
 
@@ -166,6 +172,9 @@ cd frontend && npm ci && npm test && npm run build
 ---
 
 ## GitFlow
+
+El gráfico reproduce el historial real hasta `v0.3.0`, incluido el hotfix de
+CI, las ramas documentales, la preparación de releases, los tags y el merge back.
 
 <p align="center">
   <img src="diagrams/rendered/gitflow.svg" alt="GitFlow PartnerHub" width="760">
