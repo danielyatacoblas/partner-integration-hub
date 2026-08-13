@@ -3,7 +3,7 @@
 | Recurso | Contenido |
 |---|---|
 | [Arquitectura](ARCHITECTURE.md) | Modelo canónico, Camel, retry y DLQ |
-| [Capturas](screenshots) | Consola de integración en escritorio y móvil |
+| [Capturas](screenshots) | Cinco vistas en temas claro/oscuro y evidencia móvil |
 | [Diagramas](../diagrams) | Arquitectura, routing y GitFlow |
 | [Contrato OpenAPI](../src/main/resources/contracts/openapi.yaml) | API REST versionada |
 
